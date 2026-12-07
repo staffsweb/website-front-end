@@ -1,3 +1,4 @@
+@use "sass:map";
 @use "../../assets/styles/__vars/breakpoints";
 @use "../../assets/styles/__vars/colours";
 @use "../../assets/styles/__vars/config";
@@ -8,7 +9,11 @@
     &--bg-dark-blue {
         background: colours.$dark-blue;
         background-size: 300px;
-        padding: spacing.$spacing-4xl;
+        padding: spacing.$spacing-xl;
+
+        @media (min-width: map.get(breakpoints.$breakpoint-stages, 'tablet')) {
+            padding: spacing.$spacing-4xl;
+        }
 
         &, & a, & h2 {
             color: white;
@@ -46,6 +51,14 @@
         & h2, & h3 {
             color: colours.$dark-blue;
         }
+    }
+
+    & .accordion {
+        margin-bottom: spacing.$spacing-xl;
+    }
+    
+    & .accordion__toggle {
+        color: inherit;
     }
 }
 @media (min-width: breakpoints.$third-breakpoint) {

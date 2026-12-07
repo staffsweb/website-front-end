@@ -310,7 +310,8 @@
                         <div class="FileBrowser-itemPreview">
                             
                             <code class="Code Code--lang-SCSS FileBrowser-code hljs">
-                                <pre><span class="hljs-keyword">@use</span> <span class="hljs-string">&quot;../../assets/styles/__vars/breakpoints&quot;</span>;
+                                <pre><span class="hljs-keyword">@use</span> <span class="hljs-string">&quot;sass:map&quot;</span>;
+<span class="hljs-keyword">@use</span> <span class="hljs-string">&quot;../../assets/styles/__vars/breakpoints&quot;</span>;
 <span class="hljs-keyword">@use</span> <span class="hljs-string">&quot;../../assets/styles/__vars/colours&quot;</span>;
 <span class="hljs-keyword">@use</span> <span class="hljs-string">&quot;../../assets/styles/__vars/config&quot;</span>;
 <span class="hljs-keyword">@use</span> <span class="hljs-string">&quot;../../assets/styles/__vars/spacing&quot;</span>;
@@ -320,7 +321,11 @@
     &amp;--bg-dark-blue {
         <span class="hljs-attribute">background</span>: colours.<span class="hljs-variable">$dark-blue</span>;
         <span class="hljs-attribute">background-size</span>: <span class="hljs-number">300px</span>;
-        <span class="hljs-attribute">padding</span>: spacing.<span class="hljs-variable">$spacing-4xl</span>;
+        <span class="hljs-attribute">padding</span>: spacing.<span class="hljs-variable">$spacing-xl</span>;
+
+        <span class="hljs-keyword">@media</span> (<span class="hljs-attribute">min-width</span>: map.get(breakpoints.<span class="hljs-variable">$breakpoint-stages</span>, <span class="hljs-string">&#x27;tablet&#x27;</span>)) {
+            <span class="hljs-attribute">padding</span>: spacing.<span class="hljs-variable">$spacing-4xl</span>;
+        }
 
         &amp;, &amp; <span class="hljs-selector-tag">a</span>, &amp; <span class="hljs-selector-tag">h2</span> {
             <span class="hljs-attribute">color</span>: white;
@@ -358,6 +363,14 @@
         &amp; <span class="hljs-selector-tag">h2</span>, &amp; <span class="hljs-selector-tag">h3</span> {
             <span class="hljs-attribute">color</span>: colours.<span class="hljs-variable">$dark-blue</span>;
         }
+    }
+
+    &amp; <span class="hljs-selector-class">.accordion</span> {
+        <span class="hljs-attribute">margin-bottom</span>: spacing.<span class="hljs-variable">$spacing-xl</span>;
+    }
+    
+    &amp; <span class="hljs-selector-class">.accordion__toggle</span> {
+        <span class="hljs-attribute">color</span>: inherit;
     }
 }
 <span class="hljs-keyword">@media</span> (<span class="hljs-attribute">min-width</span>: breakpoints.<span class="hljs-variable">$third-breakpoint</span>) {
@@ -403,7 +416,7 @@
                 </li>
                 <li class="Meta-item">
                     <strong class="Meta-key">Size:</strong>
-                    <span class="Meta-value">2 KB</span>
+                    <span class="Meta-value">2.3 KB</span>
                 </li>
             </ul>
         </div>
