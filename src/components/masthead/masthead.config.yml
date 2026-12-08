@@ -10,6 +10,3 @@ variants:
   - name: course
     context:
       title: 'Computer Gameplay Design, Production and Programming'
-
-  - name: home-page-2026
-    status: wip
