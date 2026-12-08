@@ -391,6 +391,7 @@
 
       h1 {
         color: colours.$dark-blue;
+        margin-right: spacing.$spacing-lg;
       }
 
       @media (min-width: map.get(breakpoints.$breakpoint-stages, 'mobile-wide')) {
@@ -399,6 +400,8 @@
         bottom: 0;
         left: 0;
         z-index: 1;
+        display: flex;
+        align-items: center;
         box-sizing: border-box;
         padding: spacing.$spacing-5xl 0 spacing.$spacing-xs spacing.$spacing-4xl;
         background: linear-gradient(
