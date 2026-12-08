@@ -355,10 +355,6 @@
       }
     }
 
-    &__headline {
-      
-    }
-
     @media (max-width: map.get(breakpoints.$breakpoint-stages, 'mobile-wide')) {
       min-height: 35rem;
 
@@ -368,6 +364,59 @@
 
       &__story {
         padding: spacing.$spacing-3xl 0 spacing.$spacing-md;
+      }
+    }
+  }
+
+  &--image-banner {
+    position: relative;
+    max-width: 1920px;
+    margin: 0 auto;
+    overflow: hidden;
+
+    &__hero {
+      position: relative;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    &__img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    &__story {
+      padding-top: spacing.$spacing-lg;
+
+      @media (min-width: map.get(breakpoints.$breakpoint-stages, 'mobile-wide')) {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 1;
+        box-sizing: border-box;
+        padding: spacing.$spacing-5xl 0 spacing.$spacing-xs spacing.$spacing-4xl;
+        background: linear-gradient(
+          to bottom,
+          rgba(black, 0) 0%,
+          rgba(black, 0.35) 35%,
+          rgba(black, 0.75) 65%,
+          rgba(black, 0.95) 100%
+        );
+        color: white;
+
+        & li::marker {
+          color: white;
+        }
+
+        & h1 {
+          color: white;
+        }
+
+        & h2 {
+          color: white;
+        }
       }
     }
   }
