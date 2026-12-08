@@ -389,6 +389,10 @@
     &__story {
       padding-top: spacing.$spacing-lg;
 
+      h1 {
+        color: colours.$dark-blue;
+      }
+
       @media (min-width: map.get(breakpoints.$breakpoint-stages, 'mobile-wide')) {
         position: absolute;
         right: 0;
