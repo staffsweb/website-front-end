@@ -428,6 +428,124 @@
     }
   }
 
+  &--image-banner-vertical-gradient {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    max-width: 1920px;
+    margin: 0 auto;
+    min-height: 25rem;
+    overflow: hidden;
+
+    & > .wrap {
+      position: static;
+      display: flex;
+      flex-direction: column;
+      min-height: inherit;
+    }
+
+    &__hero {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      overflow: hidden;
+
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: 1;
+        pointer-events: none;
+        background: linear-gradient(
+          to right,
+          rgba(black, 0.4) 0%,
+          rgba(black, 0.4) 47%,
+          rgba(black, 0) 52%
+        );
+      }
+    }
+
+    &__img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &__story {
+      position: relative;
+      width: 50%;
+      margin-top: auto;
+      z-index: 1;
+      box-sizing: border-box;
+      padding: spacing.$spacing-5xl spacing.$spacing-2xl spacing.$spacing-xl 0;
+      color: white;
+
+      & li::marker {
+        color: white;
+      }
+
+      .grid {
+        @media (min-width: breakpoints.$third-breakpoint) {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: baseline;
+
+          &:after {
+            display: none;
+          }
+        }
+      }
+
+      & h1 {
+        color: white;
+        font-size: 3rem;
+        margin-right: spacing.$spacing-xl;
+      }
+
+      & h2 {
+        color: white;
+      }
+    }
+
+    @media (max-width: map.get(breakpoints.$breakpoint-stages, 'mobile-wide')) {
+      min-height: 0;
+
+      &__hero {
+        position: relative;
+        inset: auto;
+
+        &::after {
+          display: none;
+        }
+      }
+
+      &__img {
+        height: auto;
+      }
+
+      &__accolade {
+        display: none;
+      }
+
+      &__story {
+        position: static;
+        width: auto;
+        margin-top: 0;
+        height: auto;
+        padding: spacing.$spacing-lg 0;
+        background: none;
+        color: colours.$dark-blue;
+
+        & li::marker,
+        & h1,
+        & h2 {
+          color: colours.$dark-blue;
+        }
+      }
+    }
+  }
+
   &__award-selector, &__study-option-selector {
     margin-bottom: spacing.$spacing-lg;
     width: auto;

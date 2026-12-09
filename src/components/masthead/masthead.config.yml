@@ -15,3 +15,10 @@ variants:
     context:
       title: 'Student life'
     status: wip
+
+  - name: image-banner-vertical-gradient
+    label: 'Image banner with vertical gradient'
+    context:
+      title: 'Apply now for September 2027'
+      subtitle: "Find where you belong. We'll back you all the way."
+    status: wip
