@@ -71,10 +71,6 @@
     @media (max-width: map.get(breakpoints.$breakpoint-stages, 'tablet')) {  
       display: block;
 
-      .hgroup {
-        margin-top: -(spacing.$spacing-2xl);
-      }
-
       .banner__body {
         width: 100%;
       }
