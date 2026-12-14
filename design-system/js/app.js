@@ -444,7 +444,7 @@ if(anchorTarget == "#courses__postgraduate")
     }
 
     function globalSearchUrl(query) {
-      return "https://www.staffs.ac.uk/search#gsc.tab=0&gsc.q=" + query;
+      return "https://www.staffs.ac.uk/search?search[query]=" + query;
     }
 
     $("#global-search__keywords--whole-site").keyup(function (e) {
