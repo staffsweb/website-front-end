@@ -1,6 +1,6 @@
-<div class="image-gallery  grid  grid-5-cols">
+<div class="grid  grid-5-cols  image-gallery">
   {% for i in 1..10 %}
-    <article class="margin-bottom-lg" aria-label="{{ captions[i-1] }}">
+    <article aria-label="{{ captions[i-1] }}">
         <figure>
             <a href="#" data-modal-trigger="image-gallery-modal-{{ i }}">
               <svg class="image-gallery__magnify" viewBox="0 0 41 43" fill="none" xmlns="http://www.w3.org/2000/svg">

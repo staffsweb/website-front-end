@@ -1,4 +1,23 @@
+@use "../../assets/styles/__vars/layout";
+
 .image-gallery {
+    article {
+        position: relative;
+        margin-bottom: layout.$grid-gutter;
+    }
+
+    figure {
+        margin-bottom: 0;
+    }
+
+    .tile__title {
+        position: absolute;
+        bottom: 0;
+        left: layout.$grid-gutter * 0.5;
+        z-index: 1;
+        margin: 0 !important;
+    }
+
     &__magnify {
         position: absolute;
         right: 5px;
